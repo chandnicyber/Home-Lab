@@ -1,45 +1,27 @@
 # Cybersecurity Portfolio
 
-**Hands-on home lab development, security investigations, and practical projects.**
+**Developing practical cybersecurity skills through hands-on labs, investigations, and documented projects.**
 
-## Professional Focus
+### Professional Focus
+Aspiring cybersecurity professional targeting entry-level **SOC Analyst, Security Operations, Threat Detection, and Cybersecurity Analyst** roles. I bring experience in financial services, business operations, risk awareness, and customer-facing management.
 
-Aspiring cybersecurity professional pursuing entry-level opportunities in **Security Operations, SOC Analysis, Threat Detection, and Cybersecurity Analysis**.
+**Industry interests:** Healthcare · Finance · Cryptocurrency · Aviation · Construction · Energy · Government · Technology · Critical Infrastructure
 
-I bring experience in financial services, business operations, risk awareness, and customer-facing management, alongside developing technical capabilities in cybersecurity.
+### Current Learning Areas
+**Systems:** Linux · Windows · macOS · iOS  
+**Security:** SOC operations · SIEM concepts · Log analysis · Threat detection · Incident response · Digital forensics  
+**Technical:** Networking · Python · Bash · PowerShell · Azure · AWS  
+**Frameworks:** NIST · ISO/IEC 27001 · CIS Controls · MITRE ATT&CK
 
-**Open to opportunities across industries:** healthcare, financial services, cryptocurrency, aviation, construction, energy, government, technology, and critical infrastructure.
+*These are learning areas, not claims of professional proficiency. Practical skills and tools are documented as they are used.*
 
-## Current Learning Areas
+### Home Lab
+Windows host · Oracle VirtualBox · Ubuntu Desktop VM
 
-- **Systems:** Linux, Windows, macOS, and iOS
-- **Security Operations:** SIEM concepts, log analysis, monitoring, and threat detection
-- **Networking:** TCP/IP, traffic analysis, firewalls, and network security
-- **Cloud:** Microsoft Azure and Amazon Web Services (AWS)
-- **Scripting:** Python, Bash, and PowerShell
-- **Investigation:** Incident response, digital forensics, and threat intelligence
-- **Security frameworks:** NIST, ISO/IEC 27001, CIS Controls, and MITRE ATT&CK
+### Featured Project
+[**Lab 01 – Ubuntu Installation and Virtualization**](Lab-01-Ubuntu-Installation/README.md) — completed setup of my Linux virtual machine.
 
-*These are areas of study and development, not a claim of professional proficiency. Tools and demonstrated skills are documented in individual projects as they are used.*
-
-## Home Lab
-
-- Windows host with Oracle VirtualBox
-- Ubuntu Desktop virtual machine
-- Intel Core i7 | 4 GB allocated RAM | 2 virtual CPUs | 30 GB virtual disk
-
-## Projects
-
-| Project | Focus | Status |
-|---|---|---|
-| [Lab 01 – Ubuntu Installation](Lab-01-Ubuntu-Installation/README.md) | Linux environment and virtualization setup | Completed |
-
-Future projects will explore security monitoring, operating system security, networking, cloud security, digital forensics, blockchain investigations, vulnerability assessment, and security automation.
-
-## Professional Approach
-
-Practical problem-solving, analytical thinking, accurate documentation, continuous learning, and responsible security research. Testing is performed only in authorized environments, and project findings reflect work actually completed.
-
----
+### Approach
+Analytical thinking, practical problem-solving, accurate documentation, and responsible security testing in authorized environments. Project findings reflect work actually completed.
 
 **Learn. Build. Investigate. Secure. Improve.**
